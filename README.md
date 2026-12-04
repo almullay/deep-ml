@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 0 math · 1 intuition
+**2** solved · 0 problems · 1 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://almullay.github.io/deep-ml/) to replay this filling in over time.
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Design Your Own Attention Mechanism](https://www.deep-ml.com/labs/10) | medium | 2026-12-04 | [solution](labs/0010-design-your-own-attention-mechanism) |
 
 ## Intuition
 
